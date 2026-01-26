@@ -14,7 +14,7 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 
 ### Task Assignments
 - Marc: Project proposal and wireframes
-- Maathu: User stories and data planning
+- Maathusan: User stories and data planning
 - Suvethan: GitHub setup, Kanban board, and activity blog/wiki
 
 ### Next Steps
