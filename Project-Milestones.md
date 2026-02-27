@@ -43,7 +43,7 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 
 ## Milestone 2 Progress – Project Management and Documentation
 
-**Date:** February __, 2026  
+**Date:** February 27, 2026  
 **Attendees:** Suvethan  
 
 ### Work Completed
