@@ -25,7 +25,6 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 ## Milestone 2 Progress – Back-End Setup
 
 **Date:** February 27, 2026  
-**Attendees:** Suvethan
 
 ### Work Completed
 - Initialized Node.js back-end project
@@ -44,7 +43,6 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 ## Milestone 2 Progress – Project Management and Documentation
 
 **Date:** February 27, 2026  
-**Attendees:** Suvethan  
 
 ### Work Completed
 - Updated README with instructions for running and testing the back-end
