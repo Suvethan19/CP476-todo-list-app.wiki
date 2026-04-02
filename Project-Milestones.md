@@ -4,7 +4,9 @@
 **Attendees:** Marc, Maathusan, Suvethan  
 
 ### Meeting Summary
-The team discussed the project idea for the CP476 group project. We agreed to build a To-Do List web application that helps users manage tasks and deadlines more effectively.
+The team discussed the project idea for the CP476 group project.
+We agreed to build a To-Do List web application that helps users 
+manage tasks and deadlines more effectively.
 
 ### Decisions Made
 - The project will be a To-Do List application
@@ -21,6 +23,8 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 - Complete Milestone 01 documentation
 - Finalize user stories and wireframes
 - Prepare Milestone 01 submission PDF
+
+-------------------------------------------------------------------------------
 
 ## Milestone 2 Progress – Back-End Setup
 
@@ -53,5 +57,39 @@ The team discussed the project idea for the CP476 group project. We agreed to bu
 - Ensured all development tasks are tracked through GitHub Projects
 - Kept documentation lightweight but clear for team use
 
+-------------------------------------------------------------------------------
+
+## Milestone 3 Progress – Database and API Implementation
+
+**Date:** March 31, 2026  
+
+### Work Completed
+- Integrated SQL database into backend
+- Created tasks table and schema
+- Implemented full CRUD operations (Create, Read, Update, Delete)
+- Connected routes to database logic
+
+### Decisions Made
+- Selected SQL for simplicity and local development
+- Structured backend using controllers and routes
+
+### Blockers / Resolutions
+- Encountered issues with database connections and SQL syntax
+- Resolved through debugging and testing API endpoints
+
+## Milestone 3 Progress – Integration and Testing
+
+**Date:** March 31, 2026
+
+### Work Completed
+- Tested API endpoints using Postman
+- Connected frontend to backend API
+- Verified task creation, update, and deletion
+
+### Decisions Made
+- Used fetch API for frontend-backend communication
+- Focused on core functionality before adding extra features
+
 ### Next Steps
-- Integrate database and complete CRUD logic in Milestone 3
+- Improve UI and user experience
+- Add additional features (notifications, authentication)
