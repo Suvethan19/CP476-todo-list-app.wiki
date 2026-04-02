@@ -24,8 +24,6 @@ manage tasks and deadlines more effectively.
 - Finalize user stories and wireframes
 - Prepare Milestone 01 submission PDF
 
--------------------------------------------------------------------------------
-
 ## Milestone 2 Progress – Back-End Setup
 
 **Date:** February 27, 2026  
@@ -56,8 +54,6 @@ manage tasks and deadlines more effectively.
 ### Decisions Made
 - Ensured all development tasks are tracked through GitHub Projects
 - Kept documentation lightweight but clear for team use
-
--------------------------------------------------------------------------------
 
 ## Milestone 3 Progress – Database and API Implementation
 
